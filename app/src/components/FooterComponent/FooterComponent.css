@@ -1,0 +1,11 @@
+.footer{
+    justify-self: center;
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.footer hr{
+    width: 100%;
+    margin-bottom: 4px;
+    border: 0.5px solid;
+    opacity: 0.5;
+}
