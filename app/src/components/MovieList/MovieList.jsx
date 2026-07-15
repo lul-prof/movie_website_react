@@ -91,9 +91,11 @@ const MovieList = ({ type, title, emoji }) => {
       </header>
 
       <div className="movie_cards">
-        {filterMovies.map((movie) => (
+        {
+        filterMovies.map((movie) => (
           <MovieCard key={movie.id} movie={movie} />
-        ))}
+        ))
+        }
       </div>
     </section>
   );

@@ -1,3 +1,6 @@
+.movie_list{
+    margin-top: 80px;
+}
 .movie_list_header {
     padding: 10px 30px;
     justify-content: space-between;
@@ -37,7 +40,7 @@
 }
 
 .movie_cards {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    overflow-x: auto;
 }
